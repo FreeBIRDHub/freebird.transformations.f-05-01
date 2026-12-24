@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "smcubes_standard": "2.0",
+  "modules": [
+    {
+      "module_id": "freebird.transformations.f-05-01",
+      "version": "v1.3.0",
+      "path": ".",
+      "dependency_types": {
+        "references": [
+          "freebird.input-layer.eil",
+          "freebird.manual-derivations.shared",
+          "freebird.reference-definitions.shared",
+          "freebird.reference-output-layer.f-05-01"
+        ],
+        "derived_from": [
+          "freebird.configuration.finrep",
+          "freebird.input-layer.eil",
+          "freebird.manual-derivations.shared",
+          "freebird.reference-output-layer.f-05-01",
+          "freebird.semantic-integrations.f-05-01"
+        ]
+      }
+    },
+    {
+      "module_id": "freebird.configuration.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration.finrep",
+        "branch": "v1.3.0",
+        "commit": "7b55e5d63ac14964b06e3743455549f8d2fe63a0",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.input-layer.eil",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.input-layer.eil",
+        "branch": "v1.3.0",
+        "commit": "9955487417880ef1da692513277766745580d6d6",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.manual-derivations.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivations.shared",
+        "branch": "v1.3.0",
+        "commit": "933422d2740e2cf401d4c70d635e9f541ef8a5fe",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.reference-definitions.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.shared",
+        "branch": "v1.3.0",
+        "commit": "7dff279229ecbe84f5ff60ba61ce6ea1a0a47d92",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.reference-output-layer.f-05-01",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-output-layer.f-05-01",
+        "branch": "v1.3.0",
+        "commit": "c2eaa3504c2867db11f08438f42b5bce4148ef1b",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.semantic-integrations.f-05-01",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-05-01",
+        "branch": "v1.3.0",
+        "commit": "33861e3989140c39e446a93704027a0d7e91a4fb",
+        "path": "."
+      }
+    }
+  ]
+}

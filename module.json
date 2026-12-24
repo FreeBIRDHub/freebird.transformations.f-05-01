@@ -1,0 +1,95 @@
+{
+  "module_id": "freebird.transformations.f-05-01",
+  "module_type": "cube_links",
+  "dependency_types": {
+    "references": [
+      "freebird.input-layer.eil",
+      "freebird.manual-derivations.shared",
+      "freebird.reference-definitions.shared",
+      "freebird.reference-output-layer.f-05-01"
+    ],
+    "derived_from": [
+      "freebird.configuration.finrep",
+      "freebird.input-layer.eil",
+      "freebird.manual-derivations.shared",
+      "freebird.reference-output-layer.f-05-01",
+      "freebird.semantic-integrations.f-05-01"
+    ]
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Executable SM Cubes transformations and routines for f-05-01.",
+    "v1.1.0 (2026-12-23): the content of freebird.transformations.f-05-01-ecb v1.0.0 (commit 65293001da96ee431524644b782b7d032a188c73), which the BIRD release REL_RD20260301_CT202610291646 generated and freebird.workspace.finrep-all pins, published under this module's own name. Every artefact is byte-identical to that commit; dependencies on renamed modules name them without the -ecb suffix. It replaces this module's earlier content (v1.0.0, commit 824317cb04cca1c6a6d61256eccaa446948c7e92, from the eil67 line), which only freebird.report-release.corep_finrep, now archived, pinned. freebird.transformations.f-05-01-ecb is archived.",
+    "v1.2.1 (2026-12-23): F 05.01's two TYP_INSTRMNT_147 rules on TYP_FNNCL_ASST_INSTRMNT_ANNX_V are removed: BIRD_EX_F_05.01_OL__TYP_FNNCL_ASST_INSTRMNT_ANNX_V_TYP_INSTRMNT_147_INSTRMNT_RL and BIRD_EX_F_05.01_OL__TYP_FNNCL_ASST_INSTRMNT_ANNX_V_TYP_INSTRMNT_147_LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT. Both were stubs that raised NotImplementedError (no column of their tables gives TYP_FNNCL_ASST_INSTRMNT_ANNX_V, and their main tables are the main tables of other products of the report). Removed with them: the 2 cube links that named them (F_05.01_OL__INSTRMNT_RL_EIL__TYP_FNNCL_ASST_INSTRMNT_ANNX_V_TYP_INSTRMNT_147_INSTRMNT_RL, F_05.01_OL__LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_EIL__TYP_FNNCL_ASST_INSTRMNT_ANNX_V_TYP_INSTRMNT_147_LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT), the 8 cube_structure_item_links of those links and the 8 value routines of the two products."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_link",
+      "row_selector": "rows selected by report transformation",
+      "rows_expected": 203,
+      "rows_written": 203,
+      "sha256": "93e46da5bdf862e9fb53156244f3a2d785140278bfdd7a0d7cb5018512712524"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_structure_item_link",
+      "row_selector": "rows selected by owning cube link",
+      "rows_expected": 212,
+      "rows_written": 212,
+      "sha256": "6fe55ccfcf7f07d0a1ba5b37f2a0fd3b406b69fa568501853c0b7e0541c58204"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "output_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "logical_transformation_rule",
+      "row_selector": "rows selected by executable metadata ownership",
+      "rows_expected": 235,
+      "rows_written": 235,
+      "sha256": "bdd92d7fe1083a57e427c11e3ef7af4bd7c4ae0f8606ddd739264e360f66ce5c"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/routine.csv",
+      "output_file": "artefacts/smcubes_artefacts/routine.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "routine",
+      "row_selector": "rows selected by executable metadata ownership",
+      "rows_expected": 160,
+      "rows_written": 160,
+      "sha256": "924bec0d7b7a1e5511f898519a8fafd3013e003baa5d71c79497ce91e5f40235"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.configuration.finrep": "v1.3.0",
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.manual-derivations.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.reference-output-layer.f-05-01": "v1.3.0",
+    "freebird.semantic-integrations.f-05-01": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.f-05-01",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.transformations.f-05-01"
+  },
+  "artefact_paths": "module",
+  "content_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.f-05-01-ecb",
+    "branch": "v1.0.0",
+    "commit": "65293001da96ee431524644b782b7d032a188c73",
+    "path": "."
+  }
+}
